@@ -1,0 +1,90 @@
+/* Paleta de colores*/
+:root {
+    --color-fondo: #f0f7ff;
+    --color-primario: #1e3a8a;
+    --color-secundario: #e0f2fe;
+    --color-login: #2563eb;
+    
+    --btnPrimary: #0369a1;
+    --btnSecondary: #64748b;
+    
+    --color-texto: #0f172a;
+    --color-borde: #cbd5e1;
+    --color-acento: #0ea5e9;
+    
+    --color-extra-purple: #4338ca;
+    --color-gradient-mix: linear-gradient(135deg, #1e3a8a 0%, #2563eb 50%, #4338ca 100%);
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background: linear-gradient(100deg, var(--color-primario), var(--color-secundario));
+}
+.caja{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 10px;
+    box-shadow: 5px 5px 8px var(--color-secundario);
+    width: 30%;
+    height: 350px;
+    background: radial-gradient(circle at top left, var(--color-login), transparent 45%),
+                radial-gradient(circle at bottom right, var(--color-login), transparent 45%);
+}
+form img{
+    width: 150px;
+    border-radius: 50%;
+}
+form h1{
+    font-size: 35px;
+    color: var(--color-texto);
+    font-weight: 400;
+}
+form p{
+    font-size: 18px;
+    color: var(--color-texto);
+    font-weight: 300;
+}
+form input{
+    width: 80%;
+    height: 35px;
+    border: 0;
+    border-radius: 10px;
+    outline: none;
+    font-size: 20px;
+    padding-left: 10px;
+    margin-bottom: 10px;
+}
+form .buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+}
+form button{
+    width: 120px;
+    height: 35px;
+    color: var(--color-texto);
+    border-radius: 10px;
+    font-size: 22px;
+    border: 0;
+}
+form #btn-primary{
+    color: var(--color-texto);
+    background-color: var(--btnPrimary);
+}
+form #btn-Secnondary{
+    color: var(--color-texto);
+    background-color: var(--btnSecondary);
+}
