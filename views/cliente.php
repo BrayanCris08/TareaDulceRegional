@@ -2,7 +2,7 @@
 session_start();
 
 require_once __DIR__ . '/../controller/AuthController.php';
-require_once __DIR__ . '/../controller/ClienteController.php'; // Cambiado a Cliente
+require_once __DIR__ . '/../controller/ClienteController.php'; 
 
 AuthController::verificarSesion();
 
@@ -11,7 +11,7 @@ function e($valor): string
     return htmlspecialchars((string)($valor ?? ''), ENT_QUOTES, 'UTF-8');
 }
 
-$clienteController = new ClienteController(); // Cambiado a Cliente
+$clienteController = new ClienteController(); 
 $mensaje = '';
 $tipoMensaje = '';
 $modoEditar = false;
